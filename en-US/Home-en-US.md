@@ -2,7 +2,7 @@
 
 ## Command reference
 
-[Commands](Command)
+[Commands](Command-en-US)
 
 ## Tips
 

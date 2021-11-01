@@ -52,6 +52,24 @@ Bot の基本情報を表示します。
   - 設定値は`allow`, `deny`です。
   - `config policy allow`
 
+### 使用できる音声種(箇条書きは例です)
+#### ソース: watson
+https://cloud.ibm.com/docs/text-to-speech?topic=text-to-speech-voices#languageVoices
+- config voice watson ja-JP_EmiV3Voice
+
+#### ソース: gtts
+- config voice gtts ja
+
+#### ソース: gcp
+https://cloud.google.com/text-to-speech/docs/voices?hl=ja
+- config voice gcp ja-JP-Wavenet-A
+- config voice gcp ja-JP-Wavenet-B
+
+#### ソース: azure
+https://docs.microsoft.com/ja-jp/azure/cognitive-services/speech-service/language-support#neural-voices
+- config voice azure ja-JP-NanamiNeural
+- config voice azure ja-JP-KeitaNeural
+
 ### user
 
 ユーザー設定を変更します。  

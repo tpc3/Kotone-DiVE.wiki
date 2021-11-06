@@ -56,25 +56,25 @@ Bot の基本情報を表示します。
 ### 使用できる音声種(箇条書きは例です)
 #### ソース: watson
 https://cloud.ibm.com/docs/text-to-speech?topic=text-to-speech-voices#languageVoices
-- config voice watson ja-JP_EmiV3Voice
+- `config voice watson ja-JP_EmiV3Voice`
 
 #### ソース: gtts
-- config voice gtts ja
+- `config voice gtts ja`
 
 #### ソース: gcp
 https://cloud.google.com/text-to-speech/docs/voices?hl=ja
-- config voice gcp ja-JP-Wavenet-A
-- config voice gcp ja-JP-Wavenet-B
+- `config voice gcp ja-JP-Wavenet-A`
+- `config voice gcp ja-JP-Wavenet-B`
 
 #### ソース: azure
 https://docs.microsoft.com/ja-jp/azure/cognitive-services/speech-service/language-support#neural-voices
-- config voice azure ja-JP-NanamiNeural
-- config voice azure ja-JP-KeitaNeural
+- `config voice azure ja-JP-NanamiNeural`
+- `config voice azure ja-JP-KeitaNeural`
 
 #### ソース: voicetext
 https://cloud.voicetext.jp/webapi/docs/api
-- config voice voicetext show
-- config voice voicetext haruka
+- `config voice voicetext show`
+- `config voice voicetext haruka`
 
 ### user
 

@@ -43,7 +43,8 @@ Bot の基本情報を表示します。
   - `config maxchar 100`
 - voice (読み上げ音声を設定します。)
   - `config voice ソース 音声種`のように設定します。利用可能なソースは管理者にお問い合わせください。
-  - Bot に実装されているソースは`gtts`, `watson`, `gcp`, `azure` です。(2021/10/30 現在)
+  - Bot に実装されているソースは`gtts`, `watson`, `gcp`, `azure`, `voicetext` です。(2021/11/06 現在)
+  - 音声種については後述。
 - readbots (Bot の送信したメッセージを読み上げるかどうか設定します。)
   - `config readbots true`
 - readname (名前をメッセージの前に読み上げるかどうか設定します。)
@@ -70,13 +71,21 @@ https://docs.microsoft.com/ja-jp/azure/cognitive-services/speech-service/languag
 - config voice azure ja-JP-NanamiNeural
 - config voice azure ja-JP-KeitaNeural
 
+#### ソース: voicetext
+https://cloud.voicetext.jp/webapi/docs/api
+- config voice voicetext show
+- config voice voicetext haruka
+
 ### user
 
 ユーザー設定を変更します。  
-ここで行った設定はギルドの全体設定を上書きします。
+ここで行った設定はギルドの全体設定より優先されます。
 
 - voice (ユーザー別音声を設定します。)
   - 使い方は`config voice`と同様です。
+- name (読み上げ時のユーザー名を設定します。)
+  - 引数に読み上げてほしい名前を指定します。
+  - 設定していないユーザーの場合はDiscordの表示名を読み上げます。
 - delete (ユーザー別設定を取り消します。)
   - 引数はありません。`user delete`と実行してください。
 

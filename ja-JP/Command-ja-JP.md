@@ -77,9 +77,9 @@ https://cloud.voicetext.jp/webapi/docs/api
 - `config voice voicetext haruka`
 
 #### ソース: voicevox
-他の音声種に比べて低速です。
-長い文ほど生成に時間がかかります。
-https://voicevox.hiroshiba.jp/
+他の音声種に比べて低速です。  
+長い文ほど生成に時間がかかります。  
+https://voicevox.hiroshiba.jp/  
 - `config voice voicevox 四国めたんノーマル`
 - `config voice voicevox ずんだもんあまあま`
 

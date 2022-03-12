@@ -49,6 +49,37 @@ Ex: `config prefix !` (Changes prefix to `!`)
   - Values are: `allow`, `deny`.
   - `config policy allow`
 
+### Available voice source
+#### source: watson
+https://cloud.ibm.com/docs/text-to-speech?topic=text-to-speech-voices#languageVoices
+- `config voice watson en-US_AllisonV3Voice`
+- `config voice watson en-US_HenryV3Voice`
+
+#### source: gtts
+- `config voice gtts en`
+
+#### source: gcp
+https://cloud.google.com/text-to-speech/docs/voices?hl=ja
+- `config voice gcp en-US-Wavenet-A`
+- `config voice gcp en-US-Wavenet-B`
+
+#### source: azure
+https://docs.microsoft.com/ja-jp/azure/cognitive-services/speech-service/language-support#neural-voices
+- `config voice azure en-US-AmberNeural`
+- `config voice azure en-US-BrandonNeural`
+
+#### source: voicetext (Japanese only)
+https://cloud.voicetext.jp/webapi/docs/api
+- `config voice voicetext show`
+- `config voice voicetext haruka`
+
+#### ソース: voicevox (Japanese only)
+https://voicevox.hiroshiba.jp/  
+Slower than other sources.  
+The longer the sentence, the longer it takes to generate.  
+- `config voice voicevox 四国めたんノーマル`
+- `config voice voicevox ずんだもんあまあま`
+
 ### user
 
 Changes user configs.  

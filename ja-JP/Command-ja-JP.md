@@ -76,6 +76,11 @@ https://cloud.voicetext.jp/webapi/docs/api
 - `config voice voicetext show`
 - `config voice voicetext haruka`
 
+#### ソース: voicevox
+https://voicevox.hiroshiba.jp/
+- `config voice voicevox 四国めたんノーマル`
+- `config voice voicevox ずんだもんあまあま`
+
 ### user
 
 ユーザー設定を変更します。  

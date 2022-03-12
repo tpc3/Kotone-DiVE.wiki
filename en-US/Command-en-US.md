@@ -73,7 +73,7 @@ https://cloud.voicetext.jp/webapi/docs/api
 - `config voice voicetext show`
 - `config voice voicetext haruka`
 
-#### ソース: voicevox (Japanese only)
+#### source: voicevox (Japanese only)
 https://voicevox.hiroshiba.jp/  
 Slower than other sources.  
 The longer the sentence, the longer it takes to generate.  

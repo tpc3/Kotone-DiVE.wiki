@@ -83,6 +83,19 @@ https://voicevox.hiroshiba.jp/
 - `config voice voicevox 四国めたんノーマル`
 - `config voice voicevox ずんだもんあまあま`
 
+#### ソース: coeiroink
+https://coeiroink.com/
+ソースのホストが導入している音声種が使用できます。
+詳しくはホストにお問い合わせください。
+- `config voice coeiroink つくよみちゃんれいせい`
+- `config voice coeiroink 松嘩りすくアナウンス`
+
+#### ソース: aquestalk-proxy
+音声種の名前はソースの実装によって異なります。
+詳しくはホストにお問い合わせください。
+- `config voice aquestalk-proxy f1`
+- `config voice aquestalk-proxy m2`
+
 ### user
 
 ユーザー設定を変更します。  

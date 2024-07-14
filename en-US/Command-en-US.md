@@ -40,7 +40,6 @@ Ex: `config prefix !` (Changes prefix to `!`)
 - voice (sets voice source and type.)
   - `config voice source type`
   - Available source and type are varies(Contact your admin).
-  - Current official implementations are: `gtts`, `watson`, `gcp`, `azure`. (2021/10/30)
 - readbots (sets if read bots or not.)
   - `config readbots true`
 - readname (sets if read name before each messages.)
@@ -79,6 +78,17 @@ Slower than other sources.
 The longer the sentence, the longer it takes to generate.  
 - `config voice voicevox 四国めたんノーマル`
 - `config voice voicevox ずんだもんあまあま`
+
+#### source: coeiroink
+https://coeiroink.com/
+Ask your admin about available type.
+- `config voice coeiroink つくよみちゃんれいせい`
+- `config voice coeiroink 松嘩りすくアナウンス`
+
+#### source: aquestalk-proxy
+Ask your admin about available type.
+- `config voice aquestalk-proxy f1`
+- `config voice aquestalk-proxy m2`
 
 ### user
 

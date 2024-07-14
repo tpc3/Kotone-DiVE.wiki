@@ -43,8 +43,7 @@ Bot の基本情報を表示します。
   - `config maxchar 100`
 - voice (読み上げ音声を設定します。)
   - `config voice ソース 音声種`のように設定します。利用可能なソースは管理者にお問い合わせください。
-  - Bot に実装されているソースは`gtts`, `watson`, `gcp`, `azure`, `voicetext` です。(2021/11/06 現在)
-  - 音声種については後述。
+  - Bot に実装されているソースは後述。
 - readbots (Bot の送信したメッセージを読み上げるかどうか設定します。)
   - `config readbots true`
 - readname (名前をメッセージの前に読み上げるかどうか設定します。)
